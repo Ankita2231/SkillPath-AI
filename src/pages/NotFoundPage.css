@@ -1,0 +1,36 @@
+.not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.not-found h1 {
+    font-size: 90px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.not-found h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.not-found p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.not-found button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.not-found button:hover {
+    background-color: #1d4ed8;
+}
